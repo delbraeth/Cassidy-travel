@@ -11,7 +11,7 @@ index = (ROOT / "index.html").read_text()
 body = (ROOT / "data" / "cruise-lines.html").read_text()
 
 TITLE = "Cruise Line Guide"
-DESC = "Compare ten cruise lines side by side: who each suits, price tier, what's included, dining, destinations and Alaska options."
+DESC = "Compare eleven cruise lines side by side: who each suits, price tier, what's included, dining, destinations and Alaska options."
 URL = "https://cassidytravel.org/cruise-lines.html"
 
 head = index[:index.index('<link rel="canonical"')]
